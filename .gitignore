@@ -1,0 +1,9 @@
+# Java kompajlirani fajlovi
+*.class
+/bin/
+/build/
+
+# IDE specifični
+*.iml
+/.idea/
+/*.log

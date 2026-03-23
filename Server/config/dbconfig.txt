@@ -1,0 +1,5 @@
+#Mon Mar 09 02:17:28 CET 2026
+password=
+port=9000
+url=jdbc:mysql://localhost:3306/seminarskikozmetika
+username=root
